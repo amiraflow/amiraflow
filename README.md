@@ -7,7 +7,7 @@ Senior Fullstack Developer at an enterprise CMS company in Vienna, finishing an 
 - Building a **Kafka event-streaming project**: two services, consumer groups, schema registry, deliberate failure & replay scenarios
 - Reframing production Vert.x work in event-driven terms: event loop, non-blocking I/O, backpressure
 - Closing a **Spring Boot** gap: REST service with Spring Web, Spring Data JPA, PostgreSQL (Docker), tested with JUnit/MockMvc/Testcontainers
-- MSc coursework in Data Science: Python, and streaming ML on the side (River)
+- MSc coursework in Data Science
 
 ## 🛠️ Tech Stack
 
